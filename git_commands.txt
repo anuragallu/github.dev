@@ -1,0 +1,10 @@
+ 1 try { . "c:\Users\Nishakrishna\AppData\Local\Programs\Microsoft VS Code\c1c08d4bc3\r...
+   2 ls                                                                                     
+   3 git status                                                                             
+   4 rm testing.py                                                                          
+   5 git status                                                                             
+   6 git commit -m "added file testing"                                                     
+   7 git restore testing.py                                                                 
+   8 git status                                                                             
+   9 ls                                                                                     
+  10 git status                                                                             
